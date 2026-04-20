@@ -1,0 +1,6 @@
+@Enversoft_MiniProject_HostAddress = http://localhost:5003
+
+GET {{Enversoft_MiniProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

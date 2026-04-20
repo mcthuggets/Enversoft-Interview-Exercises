@@ -1,0 +1,46 @@
+# C# Build Artifacts
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.o
+*.so
+*.dylib
+
+# C# IDE Settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.rsuser
+*.suo
+*.sln.iml
+
+# Node.js
+node_modules/
+npm-debug.log
+npm-debug.log.*
+yarn-error.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.Spotlight-V100
+.Trashes
+
+# Build Outputs
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Miscellaneous
+*.log
+.temp
+temp/
